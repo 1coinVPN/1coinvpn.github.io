@@ -7,9 +7,9 @@
 <meta name="robots" content="noindex">
 <link rel="icon" href="logo64.webp">
 <!-- JS が無効でも必ず移動する。中国の一部ブラウザ対策 -->
-<meta http-equiv="refresh" content="4;url=https://portal.jurentp.com/">
+<meta http-equiv="refresh" content="4;url=https://np.jurentp.com/">
 <style>
-/* ダッシュボード(portal.jurentp.com)と同じ配色に揃えている。
+/* ダッシュボード(np.jurentp.com)と同じ配色に揃えている。
    背景=濃紺 #0a0e1a / アクセント=青 #2f6df6。
    ★重い処理(blur・drop-shadow・無限アニメ)は入れない。中国の回線と端末で軽く出すため★ */
 *{margin:0;padding:0;box-sizing:border-box}
@@ -56,11 +56,11 @@ body{
   <div class="bar"><b></b></div>
 </div>
 
-<a class="go" id="go" href="https://portal.jurentp.com/">移動しない場合はこちら</a>
+<a class="go" id="go" href="https://np.jurentp.com/">移動しない場合はこちら</a>
 
 <script>
 /* ★移動先はここだけ書き換える。規制でURLが変わったらこの1行のみ直せばよい★ */
-var DEST = "https://portal.jurentp.com/";
+var DEST = "https://np.jurentp.com/";
 document.getElementById("go").href = DEST;
 document.querySelector('meta[http-equiv="refresh"]').content = "4;url=" + DEST;
 setTimeout(function () { location.replace(DEST); }, 1600);
